@@ -42,6 +42,15 @@ export const projects: Project[] = [
     ],
   },
   {
+    name: "UofT Krillion",
+    group: "Projects",
+    topic: "Web game",
+    description:
+      "A daily UofT trivia game played as an ocean dive, where the rarer your answer, the deeper you sink. An LLM job writes each day's prompts overnight.",
+    stack: ["Python", "FastAPI", "PostgreSQL", "Next.js"],
+    links: [{ label: "Live site", href: "https://uoftkrillion.io" }],
+  },
+  {
     name: "LaunchPilot",
     group: "Competitions",
     topic: "Agentic workflows",
@@ -78,15 +87,6 @@ export const projects: Project[] = [
         href: "https://github.com/sunnysanitize/uoft-theft-map-project",
       },
     ],
-  },
-  {
-    name: "UofT Krillion",
-    group: "Projects",
-    topic: "Web game",
-    description:
-      "A daily UofT trivia game played as an ocean dive, where the rarer your answer, the deeper you sink. An LLM job writes each day's prompts overnight.",
-    stack: ["Python", "FastAPI", "PostgreSQL", "Next.js"],
-    links: [{ label: "Live site", href: "https://uoftkrillion.io" }],
   },
   {
     name: "Robust Portfolio Optimization",
