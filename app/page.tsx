@@ -53,7 +53,7 @@ const publications = [
     description:
       "A first-author study of whether what LLM agents say predicts what they do, in hierarchies where agents direct other agents. Workshops: IAB, AIWILD, VerifyAgents, and SocialAgent.",
     tags: ["Python", "LLM evaluation", "Multi-agent systems"],
-    paperUrl: "/language-action-decoupling.pdf",
+    paperUrl: "https://arxiv.org/abs/2611.36778",
   },
 ];
 
