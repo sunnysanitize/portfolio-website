@@ -100,5 +100,5 @@ export function ProjectEntry({
 }
 
 export function Footer() {
-  return <footer className="site-footer">Updated November 2026</footer>;
+  return <footer className="site-footer">Updated December 2026</footer>;
 }
