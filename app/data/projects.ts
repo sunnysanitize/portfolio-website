@@ -33,7 +33,7 @@ export const projects: Project[] = [
     group: "Projects",
     topic: "Multi-agent LLM systems",
     description:
-      "A multi-agent simulator that turns a user-authored world and cast of characters into a seven-day narrative.",
+      "A multi-agent simulator that turns a user-authored world and cast of characters into a seven-day narrative. Each agent remembers, plans, and only learns what it could have seen, so gossip, secrets, and factions spread on their own.",
     stack: ["Python", "Claude API", "FastAPI", "Next.js"],
     links: [
       { label: "Live site", href: "https://tinysocietyai.com" },
@@ -46,7 +46,7 @@ export const projects: Project[] = [
     group: "Projects",
     topic: "Web game",
     description:
-      "A daily UofT trivia game played as an ocean dive, where the rarer your answer, the deeper you sink. An LLM job writes each day's prompts overnight.",
+      "A daily UofT trivia game played as an ocean dive, where the rarer your answer, the deeper you sink. Each night, one LLM writes the next day's prompts and a second, from a different model family, fact-checks every answer with web search.",
     stack: ["Python", "FastAPI", "PostgreSQL", "Next.js"],
     links: [{ label: "Live site", href: "https://uoftkrillion.io" }],
   },

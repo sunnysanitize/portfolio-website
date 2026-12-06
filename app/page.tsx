@@ -44,7 +44,24 @@ const experience: {
   },
 ];
 
-const publications = [
+const publications: {
+  title: string;
+  topic: string;
+  venue: string;
+  description: string;
+  tags: string[];
+  paperUrl?: string;
+}[] = [
+  {
+    title:
+      "When Backtests Lie: Execution Assumptions in Learned Market Making",
+    topic: "Market making",
+    venue: "Accepted to FinFM @ AAAI 2027",
+    description:
+      "A first-author study of whether backtests of learned market-making strategies can be trusted, given that their results depend on how the simulator models order execution. Tested on order-by-order data for E-mini S&P 500 futures.",
+    tags: ["Python", "World models", "Market microstructure"],
+    paperUrl: "/papers/when-backtests-lie.pdf",
+  },
   {
     title:
       "Language–Action Decoupling: Speech as a Weak Proxy for Action in LLM Hierarchies",
@@ -103,7 +120,9 @@ export default function Home() {
             <p className="entry-result">{paper.venue}</p>
             <p className="entry-desc">{paper.description}</p>
             <Tags items={paper.tags} />
-            <LinkRow links={[{ label: "Paper", href: paper.paperUrl }]} />
+            {paper.paperUrl ? (
+              <LinkRow links={[{ label: "Paper", href: paper.paperUrl }]} />
+            ) : null}
           </Entry>
         ))}
       </Section>
